@@ -1,0 +1,124 @@
+"env","phi","cum_pct","is_pt"
+"Mouth bar (well sorted)",-2.5,4.69811930542498e-20,TRUE
+"Mouth bar (well sorted)",-2.25,6.37471459412256e-18,FALSE
+"Mouth bar (well sorted)",-2,6.61498018867689e-16,FALSE
+"Mouth bar (well sorted)",-1.75,5.25150787075458e-14,TRUE
+"Mouth bar (well sorted)",-1.5,3.19089167291087e-12,FALSE
+"Mouth bar (well sorted)",-1.25,1.48468026653065e-10,FALSE
+"Mouth bar (well sorted)",-1,5.29311820149898e-09,TRUE
+"Mouth bar (well sorted)",-0.75,1.44700522766636e-07,FALSE
+"Mouth bar (well sorted)",-0.5,3.03601948222201e-06,FALSE
+"Mouth bar (well sorted)",-0.25,4.89450033320811e-05,TRUE
+"Mouth bar (well sorted)",0,0.00060716239113306,FALSE
+"Mouth bar (well sorted)",0.25,0.00580622367725436,FALSE
+"Mouth bar (well sorted)",0.5,0.0429060333196837,TRUE
+"Mouth bar (well sorted)",0.75,0.245790117519668,FALSE
+"Mouth bar (well sorted)",1,1.09624426491709,FALSE
+"Mouth bar (well sorted)",1.25,3.82942105479606,TRUE
+"Mouth bar (well sorted)",1.5,10.5649773666855,FALSE
+"Mouth bar (well sorted)",1.75,23.2949859263534,FALSE
+"Mouth bar (well sorted)",2,41.7484353179477,TRUE
+"Mouth bar (well sorted)",2.25,62.2669718470157,FALSE
+"Mouth bar (well sorted)",2.5,79.7671619036357,FALSE
+"Mouth bar (well sorted)",2.75,91.2158394528013,TRUE
+"Mouth bar (well sorted)",3,96.9603638234739,FALSE
+"Mouth bar (well sorted)",3.25,99.1708685692751,FALSE
+"Mouth bar (well sorted)",3.5,99.8231031760889,TRUE
+"Mouth bar (well sorted)",3.75,99.9706444640248,FALSE
+"Mouth bar (well sorted)",4,99.9962262710714,FALSE
+"Mouth bar (well sorted)",4.25,99.9996253249557,TRUE
+"Mouth bar (well sorted)",4.5,99.9999713348428,FALSE
+"Mouth bar (well sorted)",4.75,99.9999983130215,FALSE
+"Mouth bar (well sorted)",5,99.9999999237348,TRUE
+"Mouth bar (well sorted)",5.25,99.9999999973544,FALSE
+"Mouth bar (well sorted)",5.5,99.9999999999296,FALSE
+"Mouth bar (well sorted)",5.75,99.9999999999986,TRUE
+"Mouth bar (well sorted)",6,100,FALSE
+"Mouth bar (well sorted)",6.25,100,FALSE
+"Mouth bar (well sorted)",6.5,100,TRUE
+"Mouth bar (well sorted)",6.75,100,FALSE
+"Mouth bar (well sorted)",7,100,FALSE
+"Mouth bar (well sorted)",7.25,100,TRUE
+"Mouth bar (well sorted)",7.5,100,FALSE
+"Fluvial ch. (mod. sorted)",-2.5,0.0147844614722891,FALSE
+"Fluvial ch. (mod. sorted)",-2.25,0.036117530088789,TRUE
+"Fluvial ch. (mod. sorted)",-2,0.083653736107616,FALSE
+"Fluvial ch. (mod. sorted)",-1.75,0.183766283429351,FALSE
+"Fluvial ch. (mod. sorted)",-1.5,0.383038056758974,TRUE
+"Fluvial ch. (mod. sorted)",-1.25,0.757921943871973,FALSE
+"Fluvial ch. (mod. sorted)",-1,1.42448598553679,FALSE
+"Fluvial ch. (mod. sorted)",-0.75,2.54464963812538,TRUE
+"Fluvial ch. (mod. sorted)",-0.5,4.32381327468328,FALSE
+"Fluvial ch. (mod. sorted)",-0.25,6.99463827552525,FALSE
+"Fluvial ch. (mod. sorted)",0,10.7840374680507,TRUE
+"Fluvial ch. (mod. sorted)",0.25,15.8655253931457,FALSE
+"Fluvial ch. (mod. sorted)",0.5,22.3058423860642,FALSE
+"Fluvial ch. (mod. sorted)",0.75,30.0205514307452,TRUE
+"Fluvial ch. (mod. sorted)",1,38.7548481097992,FALSE
+"Fluvial ch. (mod. sorted)",1.25,48.1009925722207,FALSE
+"Fluvial ch. (mod. sorted)",1.5,57.5532000559726,TRUE
+"Fluvial ch. (mod. sorted)",1.75,66.5882429102375,FALSE
+"Fluvial ch. (mod. sorted)",2,74.7507462453077,FALSE
+"Fluvial ch. (mod. sorted)",2.25,81.7204231217584,TRUE
+"Fluvial ch. (mod. sorted)",2.5,87.3451045526442,FALSE
+"Fluvial ch. (mod. sorted)",2.75,91.6353198672416,FALSE
+"Fluvial ch. (mod. sorted)",3,94.7281491109937,TRUE
+"Fluvial ch. (mod. sorted)",3.25,96.8354583883327,FALSE
+"Fluvial ch. (mod. sorted)",3.5,98.1925083811571,FALSE
+"Fluvial ch. (mod. sorted)",3.75,99.0184671371355,TRUE
+"Fluvial ch. (mod. sorted)",4,99.4936004725305,FALSE
+"Fluvial ch. (mod. sorted)",4.25,99.7519257544291,FALSE
+"Fluvial ch. (mod. sorted)",4.5,99.8846689299717,TRUE
+"Fluvial ch. (mod. sorted)",4.75,99.9491379324836,FALSE
+"Fluvial ch. (mod. sorted)",5,99.9787305035433,FALSE
+"Fluvial ch. (mod. sorted)",5.25,99.9915687869712,TRUE
+"Fluvial ch. (mod. sorted)",5.5,99.9968328758167,FALSE
+"Fluvial ch. (mod. sorted)",5.75,99.9988728792644,FALSE
+"Fluvial ch. (mod. sorted)",6,99.9996200665105,TRUE
+"Fluvial ch. (mod. sorted)",6.25,99.9998787199429,FALSE
+"Fluvial ch. (mod. sorted)",6.5,99.9999633445468,FALSE
+"Fluvial ch. (mod. sorted)",6.75,99.9999895121528,TRUE
+"Fluvial ch. (mod. sorted)",7,99.9999971596545,FALSE
+"Fluvial ch. (mod. sorted)",7.25,99.999999271989,FALSE
+"Fluvial ch. (mod. sorted)",7.5,99.9999998234218,TRUE
+"Debris flow (poorly)",-2.5,8.45657223513357,FALSE
+"Debris flow (poorly)",-2.25,10.1893973737236,FALSE
+"Debris flow (poorly)",-2,12.1672504574381,TRUE
+"Debris flow (poorly)",-1.75,14.4004379001971,FALSE
+"Debris flow (poorly)",-1.5,16.8947350212405,FALSE
+"Debris flow (poorly)",-1.25,19.6506324790852,TRUE
+"Debris flow (poorly)",-1,22.6627352376868,FALSE
+"Debris flow (poorly)",-0.75,25.9193649042332,FALSE
+"Debris flow (poorly)",-0.5,29.4024078348451,TRUE
+"Debris flow (poorly)",-0.25,33.0874388040879,FALSE
+"Debris flow (poorly)",0,36.9441340181764,FALSE
+"Debris flow (poorly)",0.25,40.9369689671918,TRUE
+"Debris flow (poorly)",0.5,45.0261775169887,FALSE
+"Debris flow (poorly)",0.75,49.1689303674828,FALSE
+"Debris flow (poorly)",1,53.3206751852622,TRUE
+"Debris flow (poorly)",1.25,57.4365688155897,FALSE
+"Debris flow (poorly)",1.5,61.4729251144723,FALSE
+"Debris flow (poorly)",1.75,65.3886007711462,TRUE
+"Debris flow (poorly)",2,69.1462461274013,FALSE
+"Debris flow (poorly)",2.25,72.7133579985957,FALSE
+"Debris flow (poorly)",2.5,76.063085913355,TRUE
+"Debris flow (poorly)",2.75,79.1747606711891,FALSE
+"Debris flow (poorly)",3,82.0341330835215,FALSE
+"Debris flow (poorly)",3.25,84.6333295603982,TRUE
+"Debris flow (poorly)",3.5,86.9705482863191,FALSE
+"Debris flow (poorly)",3.75,89.0495338084784,FALSE
+"Debris flow (poorly)",4,90.8788780274132,TRUE
+"Debris flow (poorly)",4.25,92.4712013587577,FALSE
+"Debris flow (poorly)",4.5,93.8422691963091,FALSE
+"Debris flow (poorly)",4.75,95.0100961258866,TRUE
+"Debris flow (poorly)",5,95.9940843136183,FALSE
+"Debris flow (poorly)",5.25,96.8142340326349,FALSE
+"Debris flow (poorly)",5.5,97.4904544060485,TRUE
+"Debris flow (poorly)",5.75,98.0419921221623,FALSE
+"Debris flow (poorly)",6,98.4869859989764,FALSE
+"Debris flow (poorly)",6.25,98.8421465378181,TRUE
+"Debris flow (poorly)",6.5,99.1225524904262,FALSE
+"Debris flow (poorly)",6.75,99.3415512231908,FALSE
+"Debris flow (poorly)",7,99.5107463397765,TRUE
+"Debris flow (poorly)",7.25,99.640054488559,FALSE
+"Debris flow (poorly)",7.5,99.7378132771654,FALSE

@@ -1,0 +1,11 @@
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.tiff
+*_600dpi.png
+.DS_Store
+Thumbs.db

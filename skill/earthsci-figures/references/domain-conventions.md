@@ -1,0 +1,21 @@
+# Earth & Environmental Sciences Domain Conventions (`earthsci-figures`)
+
+## 1. Climate & Cryosphere (*Nature*, *Nature Communications*, *Nature Climate Change*)
+- **Quantitative R figure**: diverging zero-centred spatial rate field (`dh/dt`) with masked ocean and Benjamini–Hochberg FDR stippling ($\alpha = 0.10$); autocorrelated anomaly time series with AR(1)-corrected $n_{\text{eff}}$ trend CI (`trend_neff()`); seasonal climatology envelope (10th–90th percentile + extreme year).
+- **2D & 3D SVG models**: ice-sheet–ice-shelf–ocean cavity cross-section (Smith et al. 2019 *Nat. Commun.* language: lavender ocean, pink warm mCDW inflow, blue meltwater plume, retrograde bed, Lagrangian mass-balance box) and oblique 3D ice-shelf block with shaded nunataks, basal channel arch, iceberg/mélange, laser altimetry tracks, and basal-channel zoom inset.
+
+## 2. Sedimentology & Integrated Stratigraphy (*Nature Geoscience*, *Sedimentology*)
+- **Quantitative R figure**: **strictly rectangular beds** (constant rectangular width per bed stepping cleanly along Wentworth `M–G` classes — **never** cartoonish diagonally sloped trapezoids), high-resolution 30+ bed log with USGS vector patterns, U–Pb bentonite ages, MFS and scoured SB, depth-aligned $\delta^{13}\text{C}_{\text{org}}$ and TOC (wt%) chemostratigraphy with shaded OAE/CIE band, unified vector lithology + structure key, cumulative $\varphi$ sorting curves, and circular palaeocurrent rose diagram ($n$, mean azimuth, $R$).
+- **2D & 3D SVG models**: source-to-sink 2D basin cross-section and oblique 3D **fan-delta & shallow-lake depositional block** with shaded source mountains, braided distributary channels, stippled lake beachbars, subsurface USGS `<pattern>` cut faces (`pat_base`, `pat_congl`, `pat_sand`, `pat_shale`), 3D compass, synthetic core microfacies callouts, and horizontal facies legend.
+
+## 3. Igneous Petrology & Volcanology (*Science*, *Nature Geoscience*)
+- **Quantitative R figure**: Total Alkali–Silica (TAS, Le Bas et al. 1986) coloured by thermobarometric temperature (`magma`), chondrite-normalised REE spidergram (log vertical scale, highlighting plagioclase Eu anomaly), and EPMA core-to-rim plagioclase $\%\text{An}$ zoning transect with $\pm 1\sigma$ precision bars and shaded sieve resorption zone.
+- **2D & 3D SVG models**: depth-calibrated (0–40 km) transcrustal magmatic system (Cashman, Sparks & Blundy 2017 *Science*: Moho, stacked basaltic sills, crystal-textured mush, segregated melt lenses, BDT, recharge dykes, shallow cap & volatiles) and oblique 3D volcanic-arc plumbing block with plagioclase recharge-rim inset.
+
+## 4. Ecology & Environmental Science (*Nature*, *Nature Ecology & Evolution*, *Nature Sustainability*)
+- **Quantitative R figure** (after Gatti et al. 2021 *Nature*): regional carbon flux decomposition ($\text{FC}_{\text{tot}}$, $\text{FC}_{\text{fire}}$, $\text{NBE}$) showing all individual annual replicates behind mean $\pm$ 95% CI, multi-year NBE time series with shaded extreme droughts, and dry-season flux regression vs. warming coloured by deforestation percentage.
+- **2D & 3D SVG models**: 2D ecosystem carbon-balance cross-section contrasting intact closed-canopy sink (GPP, TER, ET recycling, eddy-covariance tower, deep soil carbon) vs. deforested/fire frontier source, and oblique 3D forest-frontier watershed block with aircraft $\text{CO}_2$ vertical-profiling spiral and tropospheric drawdown/enhancement inset.
+
+## 5. Hydrology & Hydrogeology (*Nature*, *Nature Water*)
+- **Quantitative R figure** (after Jasechko et al. 2024 *Nature*): multidecadal well depth hydrographs (reversed depth axis) contrasting accelerating depletion, moderate decline, and Managed Aquifer Recharge (MAR) recovery; aquifer-system trend distributions across climate zones showing every individual aquifer behind median + IQR; monthly catchment water budget (P, ET, pumping & net recharge/deficit).
+- **2D & 3D SVG models**: 2D regional hydrogeological section (upland recharge, confining clay aquitard `pat_aquitard`, saturated aquifer `pat_aquifer`, pumping cone of depression $t_0 \to t_1$, MAR infiltration pond, river exchange) and oblique 3D catchment & multilayer aquifer block with pumping drawdown-cone inset.

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="260.0mm" height="124.0mm" viewBox="0 0 260.0 124.0">
+<defs><linearGradient id="sky_eco" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e4f1f8" stop-opacity="1"/><stop offset="0.55" stop-color="#eef4f0" stop-opacity="1"/><stop offset="1" stop-color="#f8e8d8" stop-opacity="1"/></linearGradient><marker id="mgpp" viewBox="0 0 10 10" refX="7" refY="5" markerUnits="userSpaceOnUse" markerWidth="3.25" markerHeight="3.25" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 L2.6,5 z" fill="#0072b2"/></marker><marker id="mter" viewBox="0 0 10 10" refX="7" refY="5" markerUnits="userSpaceOnUse" markerWidth="2.60" markerHeight="2.60" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 L2.6,5 z" fill="#6e4b30"/></marker><marker id="met" viewBox="0 0 10 10" refX="7" refY="5" markerUnits="userSpaceOnUse" markerWidth="2.73" markerHeight="2.73" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 L2.6,5 z" fill="#2e86ab"/></marker><marker id="mfir" viewBox="0 0 10 10" refX="7" refY="5" markerUnits="userSpaceOnUse" markerWidth="3.25" markerHeight="3.25" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 L2.6,5 z" fill="#b8323f"/></marker><marker id="mvm" viewBox="0 0 10 10" refX="7" refY="5" markerUnits="userSpaceOnUse" markerWidth="2.73" markerHeight="2.73" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 L2.6,5 z" fill="#d55e00"/></marker><marker id="mg2" viewBox="0 0 10 10" refX="7" refY="5" markerUnits="userSpaceOnUse" markerWidth="2.21" markerHeight="2.21" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 L2.6,5 z" fill="#0072b2"/></marker></defs>
+<rect width="260.0" height="124.0" fill="white"/>
+<rect x="0.00" y="0.00" width="260.00" height="76.00" fill="url(#sky_eco)" stroke="none" stroke-width="0.3"/>
+<rect x="0.00" y="76.00" width="260.00" height="24.00" fill="#b08e6e" stroke="#554433" stroke-width="0.3"/>
+<path d="M0.00,76.00 L260.00,76.00 L260.00,80.50 L259.13,80.50 L258.26,80.50 L257.39,80.50 L256.52,80.50 L255.65,80.50 L254.78,80.50 L253.91,80.51 L253.04,80.51 L252.17,80.51 L251.30,80.51 L250.43,80.51 L249.57,80.52 L248.70,80.52 L247.83,80.52 L246.96,80.53 L246.09,80.53 L245.22,80.53 L244.35,80.54 L243.48,80.54 L242.61,80.55 L241.74,80.55 L240.87,80.56 L240.00,80.56 L239.13,80.57 L238.26,80.57 L237.39,80.58 L236.52,80.59 L235.65,80.59 L234.78,80.60 L233.91,80.61 L233.04,80.61 L232.17,80.62 L231.30,80.63 L230.43,80.63 L229.57,80.64 L228.70,80.65 L227.83,80.66 L226.96,80.67 L226.09,80.68 L225.22,80.68 L224.35,80.69 L223.48,80.70 L222.61,80.71 L221.74,80.72 L220.87,80.73 L220.00,80.74 L219.13,80.75 L218.26,80.76 L217.39,80.77 L216.52,80.78 L215.65,80.79 L214.78,80.81 L213.91,80.82 L213.04,80.83 L212.17,80.84 L211.30,80.85 L210.43,80.86 L209.57,80.88 L208.70,80.89 L207.83,80.90 L206.96,80.91 L206.09,80.93 L205.22,80.94 L204.35,80.95 L203.48,80.97 L202.61,80.98 L201.74,80.99 L200.87,81.01 L200.00,81.02 L199.13,81.04 L198.26,81.05 L197.39,81.07 L196.52,81.08 L195.65,81.10 L194.78,81.11 L193.91,81.13 L193.04,81.14 L192.17,81.16 L191.30,81.17 L190.43,81.19 L189.57,81.21 L188.70,81.22 L187.83,81.24 L186.96,81.26 L186.09,81.27 L185.22,81.29 L184.35,81.31 L183.48,81.32 L182.61,81.34 L181.74,81.36 L180.87,81.38 L180.00,81.39 L179.13,81.41 L178.26,81.43 L177.39,81.45 L176.52,81.47 L175.65,81.49 L174.78,81.50 L173.91,81.53 L173.04,81.55 L172.17,81.57 L171.30,81.60 L170.43,81.63 L169.57,81.66 L168.70,81.70 L167.83,81.74 L166.96,81.77 L166.09,81.82 L165.22,81.86 L164.35,81.90 L163.48,81.95 L162.61,82.00 L161.74,82.05 L160.87,82.10 L160.00,82.15 L159.13,82.21 L158.26,82.26 L157.39,82.32 L156.52,82.38 L155.65,82.44 L154.78,82.50 L153.91,82.56 L153.04,82.63 L152.17,82.69 L151.30,82.76 L150.43,82.82 L149.57,82.89 L148.70,82.96 L147.83,83.03 L146.96,83.10 L146.09,83.17 L145.22,83.24 L144.35,83.31 L143.48,83.38 L142.61,83.45 L141.74,83.53 L140.87,83.60 L140.00,83.67 L139.13,83.74 L138.26,83.82 L137.39,83.89 L136.52,83.96 L135.65,84.03 L134.78,84.11 L133.91,84.18 L133.04,84.25 L132.17,84.32 L131.30,84.39 L130.43,84.46 L129.57,84.54 L128.70,84.61 L127.83,84.69 L126.96,84.77 L126.09,84.86 L125.22,84.95 L124.35,85.05 L123.48,85.15 L122.61,85.25 L121.74,85.35 L120.87,85.45 L120.00,85.56 L119.13,85.67 L118.26,85.78 L117.39,85.89 L116.52,86.00 L115.65,86.11 L114.78,86.22 L113.91,86.33 L113.04,86.44 L112.17,86.55 L111.30,86.66 L110.43,86.76 L109.57,86.86 L108.70,86.96 L107.83,87.06 L106.96,87.16 L106.09,87.25 L105.22,87.34 L104.35,87.42 L103.48,87.50 L102.61,87.58 L101.74,87.65 L100.87,87.72 L100.00,87.78 L99.13,87.83 L98.26,87.88 L97.39,87.92 L96.52,87.96 L95.65,87.98 L94.78,88.00 L93.91,88.02 L93.04,88.04 L92.17,88.06 L91.30,88.08 L90.43,88.10 L89.57,88.11 L88.70,88.13 L87.83,88.15 L86.96,88.17 L86.09,88.18 L85.22,88.20 L84.35,88.22 L83.48,88.23 L82.61,88.25 L81.74,88.27 L80.87,88.28 L80.00,88.30 L79.13,88.31 L78.26,88.33 L77.39,88.34 L76.52,88.36 L75.65,88.37 L74.78,88.39 L73.91,88.40 L73.04,88.42 L72.17,88.43 L71.30,88.45 L70.43,88.46 L69.57,88.47 L68.70,88.49 L67.83,88.50 L66.96,88.51 L66.09,88.53 L65.22,88.54 L64.35,88.55 L63.48,88.56 L62.61,88.58 L61.74,88.59 L60.87,88.60 L60.00,88.61 L59.13,88.62 L58.26,88.63 L57.39,88.64 L56.52,88.66 L55.65,88.67 L54.78,88.68 L53.91,88.69 L53.04,88.70 L52.17,88.71 L51.30,88.72 L50.43,88.73 L49.57,88.74 L48.70,88.75 L47.83,88.75 L46.96,88.76 L46.09,88.77 L45.22,88.78 L44.35,88.79 L43.48,88.80 L42.61,88.81 L41.74,88.81 L40.87,88.82 L40.00,88.83 L39.13,88.84 L38.26,88.84 L37.39,88.85 L36.52,88.86 L35.65,88.87 L34.78,88.87 L33.91,88.88 L33.04,88.88 L32.17,88.89 L31.30,88.90 L30.43,88.90 L29.57,88.91 L28.70,88.91 L27.83,88.92 L26.96,88.92 L26.09,88.93 L25.22,88.93 L24.35,88.94 L23.48,88.94 L22.61,88.95 L21.74,88.95 L20.87,88.95 L20.00,88.96 L19.13,88.96 L18.26,88.97 L17.39,88.97 L16.52,88.97 L15.65,88.97 L14.78,88.98 L13.91,88.98 L13.04,88.98 L12.17,88.98 L11.30,88.99 L10.43,88.99 L9.57,88.99 L8.70,88.99 L7.83,88.99 L6.96,88.99 L6.09,89.00 L5.22,89.00 L4.35,89.00 L3.48,89.00 L2.61,89.00 L1.74,89.00 L0.87,89.00 L0.00,89.00 Z" fill="#5c432d" stroke="#3d2b1c" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0.00,76.00 L260.00,76.00" fill="none" stroke="#333333" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130.00,10.00 L130.00,117.50" fill="none" stroke="#444444" stroke-width="0.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 1.0"/>
+<rect x="13.35" y="68.80" width="1.30" height="7.20" fill="#6e4b30" stroke="none" stroke-width="0.3"/>
+<circle cx="14.00" cy="65.60" r="5.20" fill="#2f7a49" stroke="#234f32" stroke-width="0.22"/>
+<circle cx="11.14" cy="68.32" r="3.54" fill="#2f7a49" stroke="#234f32" stroke-width="0.18"/>
+<circle cx="16.86" cy="68.32" r="3.54" fill="#2f7a49" stroke="#234f32" stroke-width="0.18"/>
+<rect x="25.35" y="67.45" width="1.30" height="8.55" fill="#6e4b30" stroke="none" stroke-width="0.3"/>
+<circle cx="26.00" cy="63.65" r="5.80" fill="#388c56" stroke="#234f32" stroke-width="0.22"/>
+<circle cx="22.81" cy="66.88" r="3.94" fill="#388c56" stroke="#234f32" stroke-width="0.18"/>
+<circle cx="29.19" cy="66.88" r="3.94" fill="#388c56" stroke="#234f32" stroke-width="0.18"/>
+<rect x="38.35" y="68.35" width="1.30" height="7.65" fill="#6e4b30" stroke="none" stroke-width="0.3"/>
+<circle cx="39.00" cy="64.95" r="5.40" fill="#2c7344" stroke="#234f32" stroke-width="0.22"/>
+<circle cx="36.03" cy="67.84" r="3.67" fill="#2c7344" stroke="#234f32" stroke-width="0.18"/>
+<circle cx="41.97" cy="67.84" r="3.67" fill="#2c7344" stroke="#234f32" stroke-width="0.18"/>
+<rect x="51.35" y="67.00" width="1.30" height="9.00" fill="#6e4b30" stroke="none" stroke-width="0.3"/>
+<circle cx="52.00" cy="63.00" r="6.00" fill="#3b915a" stroke="#234f32" stroke-width="0.22"/>
+<circle cx="48.70" cy="66.40" r="4.08" fill="#3b915a" stroke="#234f32" stroke-width="0.18"/>
+<circle cx="55.30" cy="66.40" r="4.08" fill="#3b915a" stroke="#234f32" stroke-width="0.18"/>
+<rect x="65.35" y="67.90" width="1.30" height="8.10" fill="#6e4b30" stroke="none" stroke-width="0.3"/>
+<circle cx="66.00" cy="64.30" r="5.60" fill="#2f7a49" stroke="#234f32" stroke-width="0.22"/>
+<circle cx="62.92" cy="67.36" r="3.81" fill="#2f7a49" stroke="#234f32" stroke-width="0.18"/>
+<circle cx="69.08" cy="67.36" r="3.81" fill="#2f7a49" stroke="#234f32" stroke-width="0.18"/>
+<rect x="79.35" y="67.45" width="1.30" height="8.55" fill="#6e4b30" stroke="none" stroke-width="0.3"/>
+<circle cx="80.00" cy="63.65" r="5.80" fill="#358551" stroke="#234f32" stroke-width="0.22"/>
+<circle cx="76.81" cy="66.88" r="3.94" fill="#358551" stroke="#234f32" stroke-width="0.18"/>
+<circle cx="83.19" cy="66.88" r="3.94" fill="#358551" stroke="#234f32" stroke-width="0.18"/>
+<rect x="93.35" y="68.35" width="1.30" height="7.65" fill="#6e4b30" stroke="none" stroke-width="0.3"/>
+<circle cx="94.00" cy="64.95" r="5.20" fill="#2c7344" stroke="#234f32" stroke-width="0.22"/>
+<circle cx="91.14" cy="67.84" r="3.54" fill="#2c7344" stroke="#234f32" stroke-width="0.18"/>
+<circle cx="96.86" cy="67.84" r="3.54" fill="#2c7344" stroke="#234f32" stroke-width="0.18"/>
+<rect x="107.35" y="67.90" width="1.30" height="8.10" fill="#6e4b30" stroke="none" stroke-width="0.3"/>
+<circle cx="108.00" cy="64.30" r="5.40" fill="#388c56" stroke="#234f32" stroke-width="0.22"/>
+<circle cx="105.03" cy="67.36" r="3.67" fill="#388c56" stroke="#234f32" stroke-width="0.18"/>
+<circle cx="110.97" cy="67.36" r="3.67" fill="#388c56" stroke="#234f32" stroke-width="0.18"/>
+<rect x="120.35" y="69.25" width="1.30" height="6.75" fill="#6e4b30" stroke="none" stroke-width="0.3"/>
+<circle cx="121.00" cy="66.25" r="4.60" fill="#469460" stroke="#234f32" stroke-width="0.22"/>
+<circle cx="118.47" cy="68.80" r="3.13" fill="#469460" stroke="#234f32" stroke-width="0.18"/>
+<circle cx="123.53" cy="68.80" r="3.13" fill="#469460" stroke="#234f32" stroke-width="0.18"/>
+<rect x="60.60" y="44.00" width="2.80" height="32.00" fill="none" stroke="#333333" stroke-width="0.35"/>
+<path d="M60.60,47.00 L63.40,50.50" fill="none" stroke="#444444" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63.40,47.00 L60.60,50.50" fill="none" stroke="#444444" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60.60,52.00 L63.40,55.50" fill="none" stroke="#444444" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63.40,52.00 L60.60,55.50" fill="none" stroke="#444444" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60.60,57.00 L63.40,60.50" fill="none" stroke="#444444" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63.40,57.00 L60.60,60.50" fill="none" stroke="#444444" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60.60,62.00 L63.40,65.50" fill="none" stroke="#444444" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63.40,62.00 L60.60,65.50" fill="none" stroke="#444444" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60.60,67.00 L63.40,70.50" fill="none" stroke="#444444" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63.40,67.00 L60.60,70.50" fill="none" stroke="#444444" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60.60,72.00 L63.40,75.50" fill="none" stroke="#444444" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63.40,72.00 L60.60,75.50" fill="none" stroke="#444444" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58.00,44.50 L66.00,44.50" fill="none" stroke="#222222" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34.00,24.00 L34.00,52.00" fill="none" stroke="#0072b2" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mgpp)"/>
+<text x="32.00" y="34.00" font-family="Arial, Helvetica, sans-serif" font-size="3.30" fill="#0072b2" text-anchor="end" font-weight="bold"><tspan x="32.00" dy="0.00">GPP</tspan><tspan x="32.00" dy="3.79">(uptake)</tspan></text>
+<path d="M90.00,52.00 L90.00,31.00" fill="none" stroke="#6e4b30" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mter)"/>
+<text x="92.00" y="41.00" font-family="Arial, Helvetica, sans-serif" font-size="3.15" fill="#6e4b30" text-anchor="start"><tspan x="92.00" dy="0.00">TER</tspan><tspan x="92.00" dy="3.62">(resp.)</tspan></text>
+<path d="M48.00,51.00 L56.00,36.00 L74.00,26.00 L98.00,22.00" fill="none" stroke="#2e86ab" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 1.0" marker-end="url(#met)"/>
+<text x="74.00" y="18.00" font-family="Arial, Helvetica, sans-serif" font-size="3.10" fill="#2e86ab" text-anchor="middle" font-style="italic"><tspan x="74.00" dy="0.00">Moisture recycling (ET)</tspan></text>
+<text x="64.00" y="9.00" font-family="Arial, Helvetica, sans-serif" font-size="3.55" fill="#0072b2" text-anchor="middle" font-weight="bold"><tspan x="64.00" dy="0.00">Intact forest: net carbon sink (NBE &lt; 0)</tspan></text>
+<text x="62.00" y="85.00" font-family="Arial, Helvetica, sans-serif" font-size="3.10" fill="white" text-anchor="middle"><tspan x="62.00" dy="0.00">Deep soil organic carbon &amp; root network</tspan></text>
+<rect x="143.35" y="70.15" width="1.30" height="5.85" fill="#6e4b30" stroke="none" stroke-width="0.3"/>
+<circle cx="144.00" cy="67.55" r="4.00" fill="#6c8c4a" stroke="#234f32" stroke-width="0.22"/>
+<circle cx="141.80" cy="69.76" r="2.72" fill="#6c8c4a" stroke="#234f32" stroke-width="0.18"/>
+<circle cx="146.20" cy="69.76" r="2.72" fill="#6c8c4a" stroke="#234f32" stroke-width="0.18"/>
+<rect x="157.35" y="70.60" width="1.30" height="5.40" fill="#6e4b30" stroke="none" stroke-width="0.3"/>
+<circle cx="158.00" cy="68.20" r="3.60" fill="#7d9250" stroke="#234f32" stroke-width="0.22"/>
+<circle cx="156.02" cy="70.24" r="2.45" fill="#7d9250" stroke="#234f32" stroke-width="0.18"/>
+<circle cx="159.98" cy="70.24" r="2.45" fill="#7d9250" stroke="#234f32" stroke-width="0.18"/>
+<rect x="168.00" y="74.50" width="86.00" height="1.50" fill="#c4b26a" stroke="none" stroke-width="0.3"/>
+<path d="M190.80,76.00 L193.00,69.35 L194.00,66.50 L195.20,69.83 L197.20,76.00 Z" fill="#e04f1a" stroke="#9c2408" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M192.50,76.00 L194.00,70.78 L195.50,76.00 Z" fill="#f6c844" stroke="none" stroke-width="0.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M197.80,76.00 L200.00,67.25 L201.00,63.50 L202.20,67.88 L204.20,76.00 Z" fill="#e04f1a" stroke="#9c2408" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M199.50,76.00 L201.00,69.12 L202.50,76.00 Z" fill="#f6c844" stroke="none" stroke-width="0.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M204.80,76.00 L207.00,68.65 L208.00,65.50 L209.20,69.17 L211.20,76.00 Z" fill="#e04f1a" stroke="#9c2408" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M206.50,76.00 L208.00,70.22 L209.50,76.00 Z" fill="#f6c844" stroke="none" stroke-width="0.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M211.80,76.00 L214.00,70.40 L215.00,68.00 L216.20,70.80 L218.20,76.00 Z" fill="#e04f1a" stroke="#9c2408" stroke-width="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M213.50,76.00 L215.00,71.60 L216.50,76.00 Z" fill="#f6c844" stroke="none" stroke-width="0.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M195.00,66.00 L190.00,48.00 L198.00,30.00 L222.00,20.00 L242.00,24.00 L230.00,46.00 L214.00,66.00 Z" fill="#948f8b" stroke="#6e6965" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.42"/>
+<path d="M206.00,54.00 L206.00,24.00" fill="none" stroke="#b8323f" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mfir)"/>
+<text x="209.00" y="36.00" font-family="Arial, Helvetica, sans-serif" font-size="3.30" fill="#b8323f" text-anchor="start" font-weight="bold"><tspan x="209.00" dy="0.00">Fire emissions</tspan><tspan x="209.00" dy="3.79">(CO₂, CO)</tspan></text>
+<path d="M174.00,62.00 L174.00,38.00" fill="none" stroke="#d55e00" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mvm)"/>
+<text x="171.00" y="47.00" font-family="Arial, Helvetica, sans-serif" font-size="3.10" fill="#d55e00" text-anchor="end"><tspan x="171.00" dy="0.00">High TER +</tspan><tspan x="171.00" dy="3.56">stress</tspan></text>
+<path d="M148.00,44.00 L148.00,58.00" fill="none" stroke="#0072b2" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mg2)"/>
+<text x="146.00" y="48.00" font-family="Arial, Helvetica, sans-serif" font-size="2.95" fill="#0072b2" text-anchor="end"><tspan x="146.00" dy="0.00">Reduced</tspan><tspan x="146.00" dy="3.39">GPP</tspan></text>
+<text x="196.00" y="9.00" font-family="Arial, Helvetica, sans-serif" font-size="3.55" fill="#b8323f" text-anchor="middle" font-weight="bold"><tspan x="196.00" dy="0.00">Deforested frontier: net carbon source (NBE &gt; 0)</tspan></text>
+<text x="196.00" y="94.00" font-family="Arial, Helvetica, sans-serif" font-size="3.05" fill="#3d2b1c" text-anchor="middle"><tspan x="196.00" dy="0.00">Degraded topsoil &amp; lower water retention</tspan></text>
+<rect x="0.00" y="105.00" width="130.00" height="12.50" fill="#cfe6d3" stroke="none" stroke-width="0.3"/>
+<text x="65.00" y="112.36" font-family="Arial, Helvetica, sans-serif" font-size="3.25" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan x="65.00" dy="0.00">Intact closed-canopy forest (&lt;10% deforestation)</tspan></text>
+<rect x="130.00" y="105.00" width="52.00" height="12.50" fill="#efe0bd" stroke="none" stroke-width="0.3"/>
+<text x="156.00" y="112.36" font-family="Arial, Helvetica, sans-serif" font-size="3.25" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan x="156.00" dy="0.00">Fragmented edge</tspan></text>
+<rect x="182.00" y="105.00" width="78.00" height="12.50" fill="#f2c6b6" stroke="none" stroke-width="0.3"/>
+<text x="221.00" y="112.36" font-family="Arial, Helvetica, sans-serif" font-size="3.25" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan x="221.00" dy="0.00">Cleared pasture &amp; fire frontier (&gt;30% deforestation)</tspan></text>
+<path d="M130.00,105.00 L130.00,117.50" fill="none" stroke="#333333" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0 0.8"/>
+<path d="M182.00,105.00 L182.00,117.50" fill="none" stroke="#333333" stroke-width="0.24" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0 0.8"/>
+<rect x="0.15" y="105.00" width="259.70" height="12.50" fill="none" stroke="#333333" stroke-width="0.3"/>
+<text x="1.50" y="122.80" font-family="Arial, Helvetica, sans-serif" font-size="2.80" fill="#666666" text-anchor="start" font-style="italic"><tspan x="1.50" dy="0.00">Conceptual 2D ecosystem carbon-balance model (not to scale; after Gatti et al., Nature).</tspan></text>
+</svg>
