@@ -5,7 +5,7 @@ Contributions are welcome across all Natural Sciences!
 ## How to add a new discipline or figure archetype
 1. **Start with a Figure Contract**: define the one-sentence quantitative claim, panel map, statistical method, and reviewer risks.
 2. **Use synthetic or open-licensed data** with a fixed `set.seed(...)` so anyone can run your script with zero external downloads.
-3. **Follow the visual grammar** in `skill/natsci-figures-r/SKILL.md`:
+3. **Follow the visual grammar** in `skills/figures/earthsci-figures/SKILL.md`:
    - Full frame (`theme_natsci()`), inward ticks (`ticks_in()` or `theme_natsci_native_ticks()`), no gridlines;
    - Colourblind-safe palettes (`pal_okabe()`, `pal_seq()`, `pal_div()`);
    - Explicit uncertainty and `*_source_*.csv` exports;

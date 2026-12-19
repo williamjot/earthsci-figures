@@ -1,0 +1,61 @@
+Geoscience skills in skills/ (figures, data-analysis, modelling, data-access,
+research-writing, compute)
+
+This repository contains files adapted from skills bundled with Anthropic's
+Claude Science application whose SKILL.md frontmatter declares
+"license: Apache-2.0". All adapted files were modified: domain content
+(biology and life sciences) was replaced with geoscience content, and
+app-specific instructions and code were removed or rewritten. No source code
+from the Claude Science application is included; every script in this
+repository was written independently.
+
+Paths below are relative to the skill's purpose folder under skills/.
+A copy of the Apache License 2.0 is in LICENSES/Apache-2.0.txt; it applies to
+the adapted material listed here. The rest of the repository is under the MIT
+License in LICENSE.
+
+Adapted text (substantial passages kept, modified):
+  geo-literature-review/SKILL.md              from literature-review/SKILL.md
+  regional-geology-dossier/SKILL.md           from indication-dossier/SKILL.md
+  regional-geology-dossier/references/00-research-standards.md
+                                              from indication-dossier/references/00-research-standards.md
+  regional-geology-dossier/references/06-writing-style.md
+                                              from indication-dossier/references/06-writing-style.md
+  regional-geology-dossier/references/01-05, waypoint-schemas.md
+                                              structure from the corresponding indication-dossier references
+  geo-figure-style/SKILL.md                   from figure-style/SKILL.md
+
+Other sources:
+  geo-figure-r/SKILL.md                       section layout of figure-style; R visual
+                                              language merged from the repository author's
+                                              own petro-figure-r and nature-style-r skills
+  geo-figure-r/scripts/*.R                    written new; TAS vertices and normalising
+                                              values are published reference data (Le Bas
+                                              et al. 1986; McDonough & Sun 1995; Sun &
+                                              McDonough 1989) as tabulated in pyrolite (MIT)
+
+Structure and section layout only (content written new):
+  phase-equilibria            layout of alphafold2
+  magma-modelling             layout of boltz
+  seismotectonics             layout of chai1
+  geothermobarometry          layout of proteinmpnn
+  mineral-formula-recalc      layout of ligandmpnn
+  crevasse-and-fracture-mapping  layout of solublempnn
+  structural-geology          layout of diffdock
+  geodynamic-modelling        layout of evo2
+  lithosphere-flexure-thermal layout of fair-esm2
+  geochronology               layout of scgpt
+  ice-sheet-data              layout of scgpt
+  geochem-data-analysis       layout of scvi-tools
+  plate-reconstruction        layout of borzoi
+  gnss-strain                 layout of esmfold2
+  ice-flow-modelling          layout of openfold3
+  geo-maps                    layout of figure-style
+  geo-data-sources            layout of managed-model-endpoints
+  geo-compute-env             layout of compute-env-setup
+
+The Apache License, Version 2.0 is available at
+https://www.apache.org/licenses/LICENSE-2.0
+
+"Claude" and "Claude Science" are product names of Anthropic. This repository
+is an independent project and is not affiliated with or endorsed by Anthropic.
