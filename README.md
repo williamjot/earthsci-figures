@@ -50,7 +50,7 @@ Every discipline includes a **Quantitative R Figure**, a **2D Conceptual Cross-S
 
 Released under the **MIT License**, anyone can use `earthsci-figures` in **four independent ways**:
 
-1. **As an AI Agent Skill (`skill/earthsci-figures/`)**: Copy into `.agents/skills/earthsci-figures/` (Antigravity / Codex) or `.claude/skills/earthsci-figures/` (Claude Code). Your coding agent will draft a *Figure Contract*, build *Nature*-family R plots and pure-SVG 2D/3D block diagrams, run statistical integrity checks (`trend_neff`, `fdr_mask`), export `*_source_*.csv`, and inspect every rendered 300-dpi PNG for overlaps.
+1. **As an AI Agent Skill (`skills/figures/earthsci-figures/`)**: Copy into `.agents/skills/earthsci-figures/` (Antigravity / Codex) or `.claude/skills/earthsci-figures/` (Claude Code). Your coding agent will draft a *Figure Contract*, build *Nature*-family R plots and pure-SVG 2D/3D block diagrams, run statistical integrity checks (`trend_neff`, `fdr_mask`), export `*_source_*.csv`, and inspect every rendered 300-dpi PNG for overlaps.
 2. **As a Drop-In R Plotting Library (`R/style_earthsci.R` + `R/schematics_helpers.R`)**: `source()` directly into your own research scripts to gain `theme_earthsci()`, `ticks_in()`, colourblind-safe palettes (`pal_okabe`, `pal_seq`, `pal_div`), `halo_text()`, `trend_neff()`, `fdr_mask()`, USGS vector lithology fills, and `save_earthsci()`.
 3. **As a Pure-SVG 2D/3D Scientific Illustration Engine (`python/svg_engine.py`)**: Import `SVG`, `Block3D`, and `pchip` to generate publication-grade geological/environmental 2D cross-sections and 3D oblique block diagrams from reproducible code (`python examples/02_sedimentology_stratigraphy_models_svg.py [2d|3d|all]`), editable afterwards in Illustrator or Inkscape.
 4. **As Ready-to-Adapt Templates & Teaching Notebooks (`examples/` & `notebooks/`)**: Swap the synthetic data block in any script/notebook for your own `read.csv()` dataset, or open the `.ipynb` notebooks directly on GitHub for courses in scientific visualization and reproducible geosciences.
@@ -61,7 +61,7 @@ Released under the **MIT License**, anyone can use `earthsci-figures` in **four 
 
 ```text
 earthsci-figures/
-├── skill/earthsci-figures/          # AI Agent Skill (Antigravity, Claude Code, Codex)
+├── skills/figures/earthsci-figures/ # AI Agent Skill (Antigravity, Claude Code, Codex)
 │   ├── SKILL.md                     # Dual-engine workflow, Figure Contract & QA rules
 │   └── references/                  # Visual grammar, SVG 2D/3D engine & domain conventions
 ├── R/
